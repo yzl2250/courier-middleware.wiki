@@ -1,5 +1,5 @@
-1. Pull from docker xxx.
-2. Run docker xxxxx.
+1. Login docker.
+2. Run docker command "docker run -d -p 8088:8088 yzl2250/courier-middleware-docker".
 3. Open postman.
 4. Select POST and input this into the URL (http://localhost:8088/GetCourierRate).
 5. Under Body (raw), input the JSON request.
